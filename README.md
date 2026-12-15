@@ -56,10 +56,10 @@ https://dreamb-lab.github.io/my-website/
 ## 스크린샷
 
 ### 데스크톱 화면
-![Desktop Screenshot](images/screenshot-desktop.png)
+![Desktop Screenshot](images/screenshot-desktop.jpeg)
 
 ### 모바일 화면
-![Mobile Screenshot](images/screenshot-mobile.png)
+![Mobile Screenshot](images/screenshot-mobile.jpeg)
 
 ### 다크 모드
-![Dark Mode Screenshot](images/screenshot-dark.png)
+![Dark Mode Screenshot](images/screenshot-dark.jpeg)
